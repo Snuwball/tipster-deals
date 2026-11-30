@@ -2,54 +2,132 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Deals">
+<meta name="theme-color" content="#E56E31">
 <title>Local deals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+<script src="vendor/motion.js"></script>
 <style>
-  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
-  body { margin: 0 auto; padding: 12px; max-width: 960px; }
-  h1 { font-size: 1.2rem; margin: 4px 0; }
-  #meta { font-size: .8rem; opacity: .7; margin-bottom: 12px; }
-  #list { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; align-items: start; }
-  .card { border: 1px solid #8884; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
-  .card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #8882; }
-  .body { padding: 8px 10px; }
-  .title { font-weight: 600; font-size: .9rem; }
-  .price { margin-top: 4px; font-weight: 700; font-size: .9rem; }
-  .price s { font-weight: 400; opacity: .6; margin-right: 6px; }
-  .pill { display: inline-block; font-size: .7rem; font-weight: 600; background: #f90; color: #000; border-radius: 999px; padding: 2px 8px; }
-  .new { font-size: .65rem; background: #e33; color: #fff; border-radius: 6px; padding: 1px 5px; margin-left: 6px; vertical-align: middle; }
-  details { border-top: 1px solid #8883; padding: 6px 10px; }
-  summary { font-size: .8rem; font-weight: 600; cursor: pointer; }
-  details div { font-size: .8rem; white-space: pre-line; margin-top: 4px; opacity: .85; }
-  .open { display: block; padding: 8px 10px; font-size: .8rem; border-top: 1px solid #8883; text-decoration: none; }
+  :root {
+    --bg: #E56E31; --ink: #1a0d06; --cream: #fff3e6;
+    --display: "Bricolage Grotesque", system-ui, sans-serif;
+    --ease: cubic-bezier(.2, 0, 0, 1);
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); min-height: 100%; }
+  body {
+    margin: 0; min-height: 100svh; color: var(--cream);
+    font: 15px/1.45 "DM Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+
+  .mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+  .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .75; }
+  .b1 { width: 55vmax; height: 55vmax; background: #ff9a5c; top: -15%; left: -10%; animation: d1 18s ease-in-out infinite alternate; }
+  .b2 { width: 45vmax; height: 45vmax; background: #c84f1c; bottom: -20%; right: -10%; animation: d2 22s ease-in-out infinite alternate; }
+  .b3 { width: 40vmax; height: 40vmax; background: #ffb47e; top: 30%; right: 15%; animation: d3 26s ease-in-out infinite alternate; }
+  .b4 { width: 35vmax; height: 35vmax; background: #f0803f; bottom: 5%; left: 10%; animation: d1 20s ease-in-out infinite alternate-reverse; }
+  @keyframes d1 { to { transform: translate(14vw, 10vh) scale(1.15); } }
+  @keyframes d2 { to { transform: translate(-12vw, -12vh) scale(.9); } }
+  @keyframes d3 { to { transform: translate(-8vw, 14vh) scale(1.2); } }
+  .grain {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .12; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  .slider {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    gap: 16px; padding: 24px max(16px, 4vw);
+  }
+
+  .card {
+    position: relative; height: min(72svh, 560px); border-radius: 28px; overflow: hidden; background: #3a1a0a;
+    box-shadow: 0 1px 2px #0003, 0 12px 32px -8px #5a1d0066;
+    display: flex; flex-direction: column; justify-content: flex-end;
+  }
+  .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }
+  .card::before {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(to top, #0c0502f2 0%, #0c0502cc 40%, #0c050000 78%);
+  }
+  .card::after {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    -webkit-mask-image: linear-gradient(to top, #000 25%, transparent 70%);
+    mask-image: linear-gradient(to top, #000 25%, transparent 70%);
+  }
+  .where { margin: 0 0 12px; opacity: .92; font-size: .92rem; white-space: pre-line; text-shadow: 0 1px 8px #000a; }
+  .title { text-shadow: 0 2px 14px #000a; }
+  .content { position: relative; z-index: 2; padding: 20px; }
+  .title {
+    font: 700 clamp(1.3rem, 2.2vw, 1.7rem)/1.05 var(--display); letter-spacing: -.02em; text-wrap: balance; margin: 0 0 10px;
+    display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .price { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+  .price b { font: 700 1.5rem/1 var(--display); }
+  .price s { opacity: .65; }
+
+  .acc { border-top: 1px solid #fff3e62e; }
+  .acc button {
+    all: unset; box-sizing: border-box; width: 100%; padding: 11px 0; cursor: pointer;
+    display: flex; justify-content: space-between; font-size: .72rem; font-weight: 700; letter-spacing: .08em;
+  }
+  .acc .panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s var(--ease); }
+  .acc.open .panel { grid-template-rows: 1fr; }
+  .acc .panel > div { overflow: hidden; white-space: pre-line; opacity: .88; font-size: .9rem; }
+  .acc.open .panel > div { padding-bottom: 10px; }
+  .open-btn {
+    display: flex; justify-content: space-between; margin-top: 8px; padding: 12px 18px; border-radius: 999px;
+    background: var(--cream); color: var(--ink); font-weight: 700; text-decoration: none;
+  }
+  .empty { padding: 40px; text-align: center; }
+  @media (prefers-reduced-motion: reduce) { .blob { animation: none; } }
 </style>
 </head>
 <body>
-<h1>Local deals</h1>
-<div id="meta">Loading…</div>
-<div id="list"></div>
+<div class="mesh"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i></div>
+<div class="grain"></div>
+<main id="slider" class="slider" aria-label="Deals"></main>
 <script>
-const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-fetch("deals.json", { cache: "no-cache" })
-  .then((r) => r.json())
-  .then(({ generated, deals }) => {
-    document.getElementById("meta").textContent =
-      `${deals.length} deals · updated ${new Date(generated).toLocaleString()}`;
-    const top = deals[0]?.lastmod;
-    document.getElementById("list").innerHTML = deals.map((d) =>
-      `<div class="card">` +
-        (d.image ? `<img loading="lazy" src="${esc(d.image)}" alt="">` : "") +
-        `<div class="body"><div class="title">${esc(d.partner || d.title)}${d.lastmod === top ? '<span class="new">NEW</span>' : ""}</div>` +
-        `<div class="price">${d.pending
-          ? '<span class="pill">Price updating soon</span>'
-          : `${d.oldPrice ? `<s>${esc(d.oldPrice)}</s>` : ""}${esc(d.price)}`}</div></div>` +
-        d.sections.map((s) => `<details><summary>${esc(s.title)}</summary><div>${esc(s.body)}</div></details>`).join("") +
-        `<a class="open" href="${esc(d.url)}" target="_blank" rel="noopener">Open on tipster.io →</a></div>`,
-    ).join("");
-  })
-  .catch((e) => (document.getElementById("meta").textContent = "Failed to load deals.json: " + e));
+const slider = document.getElementById('slider');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+fetch('deals.json').then(r => r.json()).then(({ deals }) => {
+  if (!deals.length) { slider.innerHTML = '<p class="empty">No deals right now.</p>'; return; }
+  slider.innerHTML = deals.map(d => `
+    <article class="card">
+      <img class="bg" src="${esc(d.image)}" alt="" draggable="false">
+      <div class="content">
+        <h2 class="title">${esc(d.title)}</h2>
+        ${d.pending ? '' : `<div class="price"><b>${esc(d.price)}</b>${d.oldPrice ? `<s>${esc(d.oldPrice)}</s>` : ''}</div>`}
+        ${(() => { const w = (d.sections || []).find(s => s.title === 'WHERE'); return w ? `<p class="where">${esc(w.body)}</p>` : ''; })()}
+        ${(d.sections || []).filter(s => s.title !== 'WHERE').map(s => `
+          <div class="acc"><button type="button" aria-expanded="false">${esc(s.title)}<span>+</span></button>
+          <div class="panel"><div>${esc(s.body)}</div></div></div>`).join('')}
+        <a class="open-btn" href="${esc(d.url)}" target="_blank" rel="noopener">Open on tipster.io <span>→</span></a>
+      </div>
+    </article>`).join('');
+
+  if (window.Motion && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    Motion.animate('.card', { opacity: [0, 1], y: [24, 0] },
+      { type: 'spring', duration: .6, bounce: 0, delay: Motion.stagger(.07) });
+  }
+});
+
+slider.addEventListener('click', e => {
+  const b = e.target.closest('.acc button');
+  if (!b) return;
+  const acc = b.parentElement, open = acc.classList.toggle('open');
+  b.setAttribute('aria-expanded', open);
+  b.lastChild.textContent = open ? '×' : '+';
+});
+
 </script>
 </body>
 </html>
