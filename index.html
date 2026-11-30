@@ -46,25 +46,85 @@
     gap: 16px; padding: 24px max(16px, 4vw);
   }
 
-  .card {
-    position: relative; height: min(72svh, 560px); border-radius: 28px; overflow: hidden; background: #3a1a0a;
+  .card { position: relative; height: min(72svh, 560px); perspective: 900px; touch-action: pan-y; }
+  .flipper {
+    position: absolute; inset: 0; transform-style: preserve-3d;
+    --rx: 0deg; --ry: 0deg; --tx: 0px; --ty: 0px; --s: 1; --flip: 0deg; --mx: 50%; --my: 50%; --o: 0; --fx: .5; --fy: .5;
+    transform: translate3d(var(--tx), var(--ty), 0) rotateX(var(--rx)) rotateY(calc(var(--ry) + var(--flip))) scale(var(--s));
+    transition: transform .5s var(--ease);
+    will-change: transform;
+  }
+  .flipper.active { transition: transform .35s cubic-bezier(.2, .9, .3, 1.15); }
+  .tilt {
+    position: absolute; inset: 0; border-radius: 28px; overflow: hidden; background: #3a1a0a;
     box-shadow: 0 1px 2px #0003, 0 12px 32px -8px #5a1d0066;
     display: flex; flex-direction: column; justify-content: flex-end;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
   }
+  .flipper.active .tilt { box-shadow: 0 2px 4px #0003, 0 24px 48px -10px #5a1d00aa; }
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }
-  .card::before {
+  .tilt::before {
     content: ""; position: absolute; inset: 0; z-index: 1;
     background: linear-gradient(to top, #0c0502f2 0%, #0c0502cc 40%, #0c050000 78%);
   }
-  .card::after {
-    content: ""; position: absolute; inset: 0; z-index: 1;
-    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  .tilt::after { content: none; }
+  .bg.blur {
+    z-index: 1; filter: blur(16px); transform: scale(1.12);
     -webkit-mask-image: linear-gradient(to top, #000 25%, transparent 70%);
     mask-image: linear-gradient(to top, #000 25%, transparent 70%);
   }
+  .tilt::before { z-index: 2; }
+  .holo, .glare { position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: var(--o); transition: opacity .4s var(--ease); }
+  .holo {
+    background:
+      repeating-linear-gradient(115deg, #ff5ea8 0%, #ffd35e 14%, #5effb1 28%, #5ec8ff 42%, #b05eff 56%, #ff5ea8 70%) var(--mx) var(--my) / 250% 250%;
+    mix-blend-mode: soft-light; opacity: calc(var(--o) * .22);
+  }
+  .spark {
+    position: absolute; inset: 0; z-index: 2; pointer-events: none; mix-blend-mode: screen;
+    opacity: calc(var(--o) * .3); transition: opacity .4s var(--ease);
+    background: linear-gradient(125deg, #ff5ea8, #ffd35e, #5effb1, #5ec8ff, #b05eff, #ff5ea8) var(--mx) var(--my) / 300% 300%;
+    -webkit-mask: var(--dots) calc(var(--fx) * 70px) calc(var(--fy) * 70px) / 90px 90px;
+    mask: var(--dots) calc(var(--fx) * 70px) calc(var(--fy) * 70px) / 90px 90px;
+  }
+  .tilt { --dots: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 11 0 0 0 -7.6'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+
+  /* 0 rainbow holo: default .holo + sparse sparkle */
+  /* 1 glitter: dense colourful sparkle, pink/gold wash */
+  .tilt[data-fx="1"] .holo { background: linear-gradient(120deg, #ff9ad5, #ffe27a, #ff9ad5) var(--mx) var(--my) / 220% 220%; opacity: calc(var(--o) * .15); }
+  .tilt[data-fx="1"] .spark { -webkit-mask-size: 55px 55px; mask-size: 55px 55px; }
+  /* 2 galaxy: nebula colours + fine stars */
+  .tilt[data-fx="2"] .holo {
+    background:
+      radial-gradient(circle at var(--mx) var(--my), #7a5cff 0%, transparent 45%),
+      radial-gradient(circle at calc(100% - var(--mx)) calc(100% - var(--my)), #00d4ff 0%, transparent 50%),
+      radial-gradient(circle at 50% 100%, #ff4fd8 0%, transparent 55%);
+    mix-blend-mode: color-dodge; opacity: calc(var(--o) * .2);
+  }
+  .tilt[data-fx="2"] .spark { background: #fff; -webkit-mask-size: 40px 40px; mask-size: 40px 40px; }
+  /* 3 gold foil */
+  .tilt[data-fx="3"] .holo {
+    background: linear-gradient(105deg, transparent 20%, #ffe9a3 38%, #d19a2f 50%, #fff3c4 62%, transparent 80%) var(--mx) var(--my) / 260% 260%;
+    mix-blend-mode: overlay; opacity: calc(var(--o) * .45);
+  }
+  .tilt[data-fx="3"] .spark { background: linear-gradient(125deg, #fff0b3, #ffcf5a, #fff0b3) var(--mx) var(--my) / 300% 300%; }
+  /* 4 prism: diagonal light bars + icy sparkle */
+  .tilt[data-fx="4"] .holo {
+    background:
+      repeating-linear-gradient(-45deg, transparent 0 12px, #ffffff40 12px 14px),
+      linear-gradient(135deg, #5ec8ff, #b05eff, #5effb1) var(--mx) var(--my) / 220% 220%;
+    mix-blend-mode: overlay; opacity: calc(var(--o) * .4);
+  }
+  .tilt[data-fx="4"] .spark { background: linear-gradient(125deg, #c9f3ff, #ffffff, #d9c9ff) var(--mx) var(--my) / 300% 300%; -webkit-mask-size: 70px 70px; mask-size: 70px 70px; }
+  .glare {
+    background:
+      radial-gradient(farthest-corner circle at var(--mx) var(--my), #ffffff59 0%, #ffffff1f 30%, transparent 65%),
+      linear-gradient(115deg, transparent calc(var(--mx) - 28%), #ffffff26 var(--mx), transparent calc(var(--mx) + 28%));
+    mix-blend-mode: soft-light; opacity: calc(var(--o) * 1);
+  }
   .where { margin: 0 0 12px; opacity: .92; font-size: .92rem; white-space: pre-line; text-shadow: 0 1px 8px #000a; }
   .title { text-shadow: 0 2px 14px #000a; }
-  .content { position: relative; z-index: 2; padding: 20px; }
+  .content { position: relative; z-index: 3; padding: 20px; }
   .title {
     font: 700 clamp(1.3rem, 2.2vw, 1.7rem)/1.05 var(--display); letter-spacing: -.02em; text-wrap: balance; margin: 0 0 10px;
     display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
@@ -78,10 +138,15 @@
     all: unset; box-sizing: border-box; width: 100%; padding: 11px 0; cursor: pointer;
     display: flex; justify-content: space-between; font-size: .72rem; font-weight: 700; letter-spacing: .08em;
   }
-  .acc .panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s var(--ease); }
+  .acc .panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s cubic-bezier(.32, .72, 0, 1); }
   .acc.open .panel { grid-template-rows: 1fr; }
-  .acc .panel > div { overflow: hidden; white-space: pre-line; opacity: .88; font-size: .9rem; }
-  .acc.open .panel > div { padding-bottom: 10px; }
+  .acc .panel > div {
+    overflow: hidden; white-space: pre-line; font-size: .9rem; opacity: 0; transform: translateY(-6px); filter: blur(3px);
+    transition: opacity .35s var(--ease), transform .5s cubic-bezier(.32, .72, 0, 1), filter .35s var(--ease), padding .5s cubic-bezier(.32, .72, 0, 1);
+  }
+  .acc.open .panel > div { padding-bottom: 10px; opacity: .88; transform: none; filter: none; transition-delay: .06s; }
+  .acc button span { transition: transform .4s cubic-bezier(.32, .72, 0, 1); display: inline-block; }
+  .acc.open button span { transform: rotate(135deg); }
   .open-btn {
     display: flex; justify-content: space-between; margin-top: 8px; padding: 12px 18px; border-radius: 999px;
     background: var(--cream); color: var(--ink); font-weight: 700; text-decoration: none;
@@ -100,9 +165,11 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 fetch('deals.json').then(r => r.json()).then(({ deals }) => {
   if (!deals.length) { slider.innerHTML = '<p class="empty">No deals right now.</p>'; return; }
-  slider.innerHTML = deals.map(d => `
-    <article class="card">
+  slider.innerHTML =   deals.map((d, i) => `
+    <article class="card"><div class="flipper"><div class="tilt" data-fx="${i % 5}">
       <img class="bg" src="${esc(d.image)}" alt="" draggable="false">
+      <img class="bg blur" src="${esc(d.image)}" alt="" draggable="false">
+      <i class="holo"></i><i class="spark"></i><i class="glare"></i>
       <div class="content">
         <h2 class="title">${esc(d.title)}</h2>
         ${d.pending ? '' : `<div class="price"><b>${esc(d.price)}</b>${d.oldPrice ? `<s>${esc(d.oldPrice)}</s>` : ''}</div>`}
@@ -112,11 +179,40 @@ fetch('deals.json').then(r => r.json()).then(({ deals }) => {
           <div class="panel"><div>${esc(s.body)}</div></div></div>`).join('')}
         <a class="open-btn" href="${esc(d.url)}" target="_blank" rel="noopener">Open on tipster.io <span>→</span></a>
       </div>
-    </article>`).join('');
+    </div></div></article>`).join('');
 
   if (window.Motion && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    Motion.animate('.card', { opacity: [0, 1], y: [24, 0] },
-      { type: 'spring', duration: .6, bounce: 0, delay: Motion.stagger(.07) });
+    const cards = [...document.querySelectorAll('.card')];
+    const rnd = (n) => (Math.random() * 2 - 1) * n;
+    const spots = cards.map(c => {
+      const r = c.getBoundingClientRect();
+      const lx = innerWidth / 2, ly = innerHeight / 2;
+      return { dx: lx - (r.left + r.width / 2), dy: ly - (r.top + r.height / 2) };
+    });
+    // Slam into one stack, hold, then fan out to the grid.
+    (async () => {
+      cards.forEach((c, i) => { c.style.zIndex = i + 1; c.style.pointerEvents = 'none'; c.style.opacity = 0; });
+      const sleep = ms => new Promise(r => setTimeout(r, ms));
+      cards.forEach((c, i) => {
+        const { dx, dy } = spots[i], delay = i * .16;
+        setTimeout(() => { c.style.opacity = 1; }, delay * 1000);
+        Motion.animate(c,
+          {
+            x: [dx, dx + rnd(6)],
+            y: [dy - innerHeight * .6, dy + rnd(4)],
+            rotate: [rnd(4), rnd(3)],
+            scale: [1.08, 1],
+          },
+          { type: 'spring', duration: .7, bounce: .08, delay });
+      });
+      await sleep((cards.length - 1) * 160 + 700 + 500);
+      cards.forEach((c, i) => {
+        const wait = (cards.length - 1 - i) * 70;
+        Motion.animate(c, { x: 0, y: 0, rotate: 0 }, { type: 'spring', duration: 1, bounce: 0, delay: wait / 1000 });
+      });
+      await sleep(1700);
+      cards.forEach(c => { c.style.zIndex = ''; c.style.opacity = ''; c.style.pointerEvents = ''; });
+    })();
   }
 });
 
@@ -125,9 +221,47 @@ slider.addEventListener('click', e => {
   if (!b) return;
   const acc = b.parentElement, open = acc.classList.toggle('open');
   b.setAttribute('aria-expanded', open);
-  b.lastChild.textContent = open ? '×' : '+';
 });
-
+// Holo tilt: mouse hover or finger drag. Vertical swipes still scroll the page.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const MAX = 4, PULL = 10;
+  const reset = t => {
+    t.classList.remove('active');
+    for (const [k, v] of [['--rx', '0deg'], ['--ry', '0deg'], ['--tx', '0px'], ['--ty', '0px'], ['--s', 1], ['--o', 0]]) t.style.setProperty(k, v);
+  };
+  const move = e => {
+    const card = e.target.closest?.('.card');
+    if (!card) return;
+    const t = card.firstElementChild, r = card.getBoundingClientRect();
+    const zone = t.querySelector('.acc, .open-btn');
+    if (e.target.closest('.acc, .open-btn') || (zone && e.clientY >= zone.getBoundingClientRect().top)) { reset(t); return; }
+    const px = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+    const py = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+    t.style.setProperty('--fx', px.toFixed(3));
+    t.style.setProperty('--fy', py.toFixed(3));
+    t.classList.add('active');
+    t.style.setProperty('--rx', `${((.5 - py) * 2 * MAX).toFixed(2)}deg`);
+    t.style.setProperty('--ry', `${((px - .5) * 2 * MAX).toFixed(2)}deg`);
+    t.style.setProperty('--tx', `${((px - .5) * 2 * PULL).toFixed(1)}px`);
+    t.style.setProperty('--ty', `${((py - .5) * 2 * PULL).toFixed(1)}px`);
+    t.style.setProperty('--s', 1.03);
+    t.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+    t.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+    t.style.setProperty('--o', 1);
+  };
+  slider.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' || e.buttons) move(e); });
+  slider.addEventListener('pointerdown', move);
+  for (const ev of ['pointerleave', 'pointerup', 'pointercancel']) {
+    slider.addEventListener(ev, e => {
+      if (ev === 'pointerleave' && e.pointerType !== 'mouse') return;
+      slider.querySelectorAll('.flipper.active').forEach(reset);
+    });
+  }
+  slider.addEventListener('pointerout', e => {
+    const from = e.target.closest?.('.card');
+    if (from && !from.contains(e.relatedTarget)) reset(from.firstElementChild);
+  });
+}
 </script>
 </body>
 </html>
