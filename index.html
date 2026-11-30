@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Deals">
+<title>Local deals</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { margin: 0 auto; padding: 12px; max-width: 960px; }
+  h1 { font-size: 1.2rem; margin: 4px 0; }
+  #meta { font-size: .8rem; opacity: .7; margin-bottom: 12px; }
+  #list { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; align-items: start; }
+  .card { border: 1px solid #8884; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #8882; }
+  .body { padding: 8px 10px; }
+  .title { font-weight: 600; font-size: .9rem; }
+  .price { margin-top: 4px; font-weight: 700; font-size: .9rem; }
+  .price s { font-weight: 400; opacity: .6; margin-right: 6px; }
+  .pill { display: inline-block; font-size: .7rem; font-weight: 600; background: #f90; color: #000; border-radius: 999px; padding: 2px 8px; }
+  .new { font-size: .65rem; background: #e33; color: #fff; border-radius: 6px; padding: 1px 5px; margin-left: 6px; vertical-align: middle; }
+  details { border-top: 1px solid #8883; padding: 6px 10px; }
+  summary { font-size: .8rem; font-weight: 600; cursor: pointer; }
+  details div { font-size: .8rem; white-space: pre-line; margin-top: 4px; opacity: .85; }
+  .open { display: block; padding: 8px 10px; font-size: .8rem; border-top: 1px solid #8883; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>Local deals</h1>
+<div id="meta">Loading…</div>
+<div id="list"></div>
+<script>
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+fetch("deals.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then(({ generated, deals }) => {
+    document.getElementById("meta").textContent =
+      `${deals.length} deals · updated ${new Date(generated).toLocaleString()}`;
+    const top = deals[0]?.lastmod;
+    document.getElementById("list").innerHTML = deals.map((d) =>
+      `<div class="card">` +
+        (d.image ? `<img loading="lazy" src="${esc(d.image)}" alt="">` : "") +
+        `<div class="body"><div class="title">${esc(d.partner || d.title)}${d.lastmod === top ? '<span class="new">NEW</span>' : ""}</div>` +
+        `<div class="price">${d.pending
+          ? '<span class="pill">Price updating soon</span>'
+          : `${d.oldPrice ? `<s>${esc(d.oldPrice)}</s>` : ""}${esc(d.price)}`}</div></div>` +
+        d.sections.map((s) => `<details><summary>${esc(s.title)}</summary><div>${esc(s.body)}</div></details>`).join("") +
+        `<a class="open" href="${esc(d.url)}" target="_blank" rel="noopener">Open on tipster.io →</a></div>`,
+    ).join("");
+  })
+  .catch((e) => (document.getElementById("meta").textContent = "Failed to load deals.json: " + e));
+</script>
+</body>
+</html>
