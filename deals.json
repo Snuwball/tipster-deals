@@ -1,31 +1,9 @@
 {
-  "generated": "2026-12-01T19:47:59.230Z",
+  "generated": "2026-12-02T01:39:11.054Z",
   "deals": [
     {
-      "url": "https://www.tipster.io/team/41179.html",
-      "lastmod": "2026-12-01",
-      "id": "41179",
-      "title": "December’s Burger of the Month has a Latin American pulse",
-      "partner": "Tipster",
-      "price": "1 DKK",
-      "oldPrice": "1",
-      "description": "",
-      "image": "https://www.tipster.io/static/team/2026/1201/17961385108693.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Flæsketorvet 68\n1711 København V"
-        },
-        {
-          "title": "HOURS",
-          "body": "Flæsketorvet 68\n1711 København V"
-        }
-      ],
-      "pending": true
-    },
-    {
       "url": "https://www.tipster.io/team/41157.html",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-02",
       "id": "41157",
       "title": "Restaurant Grim",
       "partner": "Restaurant Grim",
@@ -47,7 +25,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41149.html",
-      "lastmod": "2026-12-01",
+      "lastmod": "2026-12-02",
       "id": "41149",
       "title": "ÅBEN",
       "partner": "ÅBEN",
