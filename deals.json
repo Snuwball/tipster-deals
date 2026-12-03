@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-03T01:58:08.213Z",
+  "generated": "2026-12-03T08:11:06.607Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41157.html",
       "lastmod": "2026-12-03",
       "id": "41157",
-      "title": "Restaurant Grim",
+      "title": "7-course menu + snacks at Restaurant Grim — In Østerbro, Alchemist alum Casper Nielsen cooks with an open fire and the harvests of his family’s farm",
       "partner": "Restaurant Grim",
-      "price": "1 DKK",
-      "oldPrice": "1",
-      "description": "Restaurant Grim",
+      "price": "550 DKK",
+      "oldPrice": "945",
+      "description": "The connection between farm and kitchen is a personal one at Restaurant Grim. Chef-owner Casper Nielsen works with the harvests of his family's farm in Northern Jutland, using fire, fermentation, and preservation to find new expressions of the ingredients he grew up eating. Norwegian scallops get a bright",
       "image": "https://www.tipster.io/static/team/2026/1128/17958662725274.jpg",
       "sections": [
         {
@@ -19,9 +19,13 @@
         {
           "title": "HOURS",
           "body": "Wednesday - Saturday 17:30-23:30"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until March 1, 2027.\nEach voucher is valid for one person.\nPurchase one or more vouchers.\nPlease reserve a table at restaurantgrim.dk and select 'Meget Grim Menu' when booking.\nThe menu is chef's choice, so dishes rotate regularly to reflect the best produce of the season.\nThe menu cannot be made vegetarian or vegan."
         }
       ],
-      "pending": true
+      "pending": false
     },
     {
       "url": "https://www.tipster.io/team/41149.html",
