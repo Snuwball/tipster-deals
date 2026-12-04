@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-04T13:06:17.839Z",
+  "generated": "2026-12-04T18:55:02.722Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41216.html",
+      "lastmod": "2026-12-04",
+      "id": "41216",
+      "title": "Amator",
+      "partner": "Amator",
+      "price": "125 DKK",
+      "oldPrice": "250",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1204/17963910331507.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Nordre Frihavnsgade 7\n2100 Copenhagen Ø"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday 9:00-15:00\nThursday - Sunday 9:00-15:00"
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41210.html",
       "lastmod": "2026-12-04",
@@ -10,7 +32,7 @@
       "price": "270 DKK",
       "oldPrice": "450",
       "description": "Bright citrus, fiery chilies, deep umami, and the irresistible crunch of something freshly fried. HANZŌ is an homage to Asia's kitchens, where sweetness, acidity, salt, and heat come together in a single bite. Across seven restaurants in Copenhagen, Aarhus, and Odense, ten servings take you through the kitchen",
-      "image": "https://www.tipster.io/static/",
+      "image": "https://www.tipster.io/static/team/2026/1204/17963910156777.jpg",
       "sections": [
         {
           "title": "WHERE",
@@ -58,7 +80,7 @@
       "price": "240 DKK",
       "oldPrice": "480",
       "description": "Raw. Unfiltered. Fermented. Folk turns organic teas and botanicals into seriously refreshing kombucha. Founder Nina Parna began developing her recipes over a decade ago at the recommendation of Claus Meyer. Today, her brews define the genre. Choose a mixed box of 12 bottles or fill your box with a single favori",
-      "image": "https://www.tipster.io/static/",
+      "image": "https://www.tipster.io/static/team/2026/1204/17963910912721.jpg",
       "sections": [
         {
           "title": "WHERE",
