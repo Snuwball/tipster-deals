@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-04T07:33:38.927Z",
+  "generated": "2026-12-04T13:06:17.839Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41210.html",
+      "lastmod": "2026-12-04",
+      "id": "41210",
+      "title": "10 servings at HANZŌ — The pan-Asian kitchen turns up the heat with sticky char siu wings, Korean fried chicken bao, and fragrant Thai curries",
+      "partner": "HANZŌ",
+      "price": "270 DKK",
+      "oldPrice": "450",
+      "description": "Bright citrus, fiery chilies, deep umami, and the irresistible crunch of something freshly fried. HANZŌ is an homage to Asia's kitchens, where sweetness, acidity, salt, and heat come together in a single bite. Across seven restaurants in Copenhagen, Aarhus, and Odense, ten servings take you through the kitchen",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Værnedamsvej 14\n1619 Copenhagen V\nSolbjergvej 8\n2000 Frederiksberg\nØsterbrogade 79\n2100 Copenhagen Ø\nSortedam Dossering 5\n2200 Copenhagen N\nToftebæksvej 1B\n2800 Lyngby\nVintapperstræde 10-14\n5000 Odense\nSkolegade 48\n6700 Esbjerg\nM. P. Bruuns Gade 22\n8000 Aarhus"
+        },
+        {
+          "title": "HOURS",
+          "body": "Copenhagen V\nMonday - Sunday 17:00-24:00\r\nFrederiksberg\nMonday - Wednesday 17:00-23:00\nThursday - Saturday 17:00-23:30\nSunday 17:00-23:00\r\nCopenhagen Ø\nMonday - Thursday 17:00-23:00\nFriday - Saturday 17:00-24:00\nSunday 17:00-23:00\r\nCopenhagen N\nMonday - Thursday 17:00-23:00\nFriday - Saturday 17:00-24:00\nSunday 17:00-23:00\r\nLyngby\nMonday - Sunday 17:00-23:00\r\nOdense\nMonday - Thursday 17:00-23:00\nFriday - Saturday 17:00-24:00\r\nEsbjerg\nMonday - Thursday 17:00-23:00\nFriday - Saturday 17:00-24:00\r\nAarhus\nMonday - Thursday 17:00-24:00\nFriday - Saturday 17:00-01:00\nSunday 17:00-23:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher is redeemable at all seven HANZŌ restaurants.\nThe voucher can be used from today until March 31, 2027.\nEach voucher is valid for one person.\nPurchase one or more vouchers.\nPlease reserve a table at madklubben.dk and select 'Evening Experience' when booking.\nThe menu can be made vegetarian or pescatarian. If this is your preference, please note it on your reservation.\nThe menu is chef's choice and rotates to reflect the best produce of the season."
+        }
+      ],
+      "pending": false
+    },
+    {
+      "url": "https://www.tipster.io/team/41202.html",
+      "lastmod": "2026-12-04",
+      "id": "41202",
+      "title": "A second chance at Restaurant Grim",
+      "partner": "Tipster",
+      "price": "1 DKK",
+      "oldPrice": "1",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1204/17963782517338.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 68\n1711 København V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Flæsketorvet 68\n1711 København V"
+        }
+      ],
+      "pending": true
+    },
+    {
+      "url": "https://www.tipster.io/team/41194.html",
+      "lastmod": "2026-12-04",
+      "id": "41194",
+      "title": "12 bottles of kombucha from Folk in Kødbyen — The Nordic kombucha declared an all-time favorite by David Zilber and Vogue",
+      "partner": "Folk",
+      "price": "240 DKK",
+      "oldPrice": "480",
+      "description": "Raw. Unfiltered. Fermented. Folk turns organic teas and botanicals into seriously refreshing kombucha. Founder Nina Parna began developing her recipes over a decade ago at the recommendation of Claus Meyer. Today, her brews define the genre. Choose a mixed box of 12 bottles or fill your box with a single favori",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 1\n1711 Copenhagen V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Friday 14:00-16:00\nSaturday 11:00-15:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until January 30, 2027.\nThe brewery is open for pick-up Friday 14:00-16:00 and Saturday 11:00-15:00.\nThe brewery will be closed from December 24, 2026 - January 8, 2027.\nEach voucher is good for 12 bottles (240 ml each). Choose a mixed box with four bottles each of Lion's Mane, Sea Buckthorn, and Sour Cherry, or a box of 12 bottles of your favorite variant.\nPurchase one or more vouchers."
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41157.html",
       "lastmod": "2026-12-04",
@@ -23,32 +97,6 @@
         {
           "title": "DETAILS",
           "body": "The voucher can be used from today until April 1, 2027.\nEach voucher is valid for one person.\nPurchase one or more vouchers.\nPlease reserve a table at restaurantgrim.dk and select 'Meget Grim Menu' when booking.\nThe menu is chef's choice, so dishes rotate regularly to reflect the best produce of the season."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41149.html",
-      "lastmod": "2026-12-03",
-      "id": "41149",
-      "title": "Pick any two draft beers at ÅBEN — A curated bar experience across five striking spaces in Kødbyen, Carlsberg Byen, Nordhavn, Roskilde, and Aarhus",
-      "partner": "ÅBEN",
-      "price": "80 DKK",
-      "oldPrice": "160",
-      "description": "ÅBEN's appetite for experimentation extends beyond the brewing tanks, giving industrial buildings and historic addresses a new lease on life. With Kødbyen as its brewing HQ, the Danish brewery brings an ever-evolving lineup of beers to five distinct bars designed to surprise and inspire. With",
-      "image": "https://www.tipster.io/static/team/2026/1202/17962325127480.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Kødbyen\nSlagtehusgade 15\n1715 Copenhagen V\nCarlsberg Byen\nFranciska Clausens Pl. 29\n1799 Copenhagen V\nNordhavn\nÅrhusgade 122\n2150 Copenhagen\nRoskilde\nHersegade 11\n4000 Roskilde\nAarhus\nRosensgade 28\n8000 Aarhus"
-        },
-        {
-          "title": "HOURS",
-          "body": "Kødbyen\nMonday - Wednesday 15:00-24:00\nThursday 15:00-01:00\nFriday - Saturday 13:00-02:00\nSunday 14:00-23:00\r\nCarlsberg Byen\nMonday - Wednesday 15:00-22:00\nThursday 15:00-24:00\nFriday 13:00-01:00\nSaturday 13:00-24:00\r\nNordhavn\nMonday - Tuesday 15:00-23:00\nWednesday - Thursday 14:00-24:00\nFriday - Saturday 13:00-01:00\r\nRoskilde\nMonday - Tuesday 14:00-23:00\nThursday 12:00-24:00\nFriday - Saturday 12:00-02:00\nSunday 12:00-18:00\r\nAarhus\nMonday 14:00-23:00\nTuesday - Thursday 14:00-24:00\nFriday - Saturday 13:00-02:00\nSunday 14:00-21:00"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher is redeemable at ÅBEN in Kødbyen, Carlsberg Byen, Nordhavn, Roskilde, and Aarhus.\nThe voucher can be used from today until March 17, 2027.\nEach voucher is good for any two draft beers.\nPurchase one or more vouchers."
         }
       ],
       "pending": false
