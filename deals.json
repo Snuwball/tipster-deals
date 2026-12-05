@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-04T18:55:02.722Z",
+  "generated": "2026-12-05T00:59:41.716Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41216.html",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "id": "41216",
       "title": "Amator",
       "partner": "Amator",
@@ -25,7 +25,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41210.html",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "id": "41210",
       "title": "10 servings at HANZŌ — The pan-Asian kitchen turns up the heat with sticky char siu wings, Korean fried chicken bao, and fragrant Thai curries",
       "partner": "HANZŌ",
@@ -50,30 +50,8 @@
       "pending": false
     },
     {
-      "url": "https://www.tipster.io/team/41202.html",
-      "lastmod": "2026-12-04",
-      "id": "41202",
-      "title": "A second chance at Restaurant Grim",
-      "partner": "Tipster",
-      "price": "1 DKK",
-      "oldPrice": "1",
-      "description": "",
-      "image": "https://www.tipster.io/static/team/2026/1204/17963782517338.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Flæsketorvet 68\n1711 København V"
-        },
-        {
-          "title": "HOURS",
-          "body": "Flæsketorvet 68\n1711 København V"
-        }
-      ],
-      "pending": true
-    },
-    {
       "url": "https://www.tipster.io/team/41194.html",
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "id": "41194",
       "title": "12 bottles of kombucha from Folk in Kødbyen — The Nordic kombucha declared an all-time favorite by David Zilber and Vogue",
       "partner": "Folk",
