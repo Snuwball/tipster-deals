@@ -1,6 +1,32 @@
 {
-  "generated": "2026-12-08T07:29:16.295Z",
+  "generated": "2026-12-08T13:03:48.890Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41245.html",
+      "lastmod": "2026-12-08",
+      "id": "41245",
+      "title": "Pick any two pizzas at Behov in Nordvest",
+      "partner": "Behov",
+      "price": "120 DKK",
+      "oldPrice": "240",
+      "description": "A Nordvest pizza institution since 2016, with a Neapolitan at the helm. Long-fermented dough, Italian ingredients, and no shortcuts. Chef Emanuele d'Avino draws on his Neapolitan roots for a menu of classics and seasonal creations. Calabrian 'nduja with goat cheese and eggplant. Wild boar sausage wi",
+      "image": "https://www.tipster.io/static/team/2026/1208/17967313184806.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Rentemestervej 94\n2400 Copenhagen NV"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday - Sunday 11:00-21:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher is redeemable at Behov.\nThe voucher can be used from today until March 17, 2027.\nEach voucher is good for two pizzas from the 'untouchable' menu – build-your-own pizzas not included.\nReservations can be made in advance at behovpizza.dk, but walk-ins are welcome.\nTakeaway orders must be placed in the restaurant or by phone."
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41216.html",
       "lastmod": "2026-12-08",
