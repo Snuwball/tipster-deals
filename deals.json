@@ -1,6 +1,58 @@
 {
-  "generated": "2026-12-11T07:57:40.474Z",
+  "generated": "2026-12-11T13:16:25.444Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41266.html",
+      "lastmod": "2026-12-11",
+      "id": "41266",
+      "title": "A menu that hits every note",
+      "partner": "Tipster",
+      "price": "1 DKK",
+      "oldPrice": "1",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1211/17969920316018.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 68\n1711 København V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Flæsketorvet 68\n1711 København V"
+        }
+      ],
+      "pending": true
+    },
+    {
+      "url": "https://www.tipster.io/team/41253.html",
+      "lastmod": "2026-12-11",
+      "id": "41253",
+      "title": "Five courses + amuse-bouche and petit fours at Botschaft",
+      "partner": "Botschaft",
+      "price": "475 DKK",
+      "oldPrice": "800",
+      "description": "German and Austrian comforts with a Michelin Bib Gourmand and a rebellious streak. Botschaft has just debuted its first set menu, giving chef Lenny Hochhauser more room to take the Alpine kitchen well beyond its familiar territory. Charcoal-grilled trout in Swiss cheese beurre blanc. Fallow deer Adana kebab wit",
+      "image": "https://www.tipster.io/static/team/2026/1211/17969868284640.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Ryesgade 25\n2200 Copenhagen N"
+        },
+        {
+          "title": "HOURS",
+          "body": "Thursday - Friday 17:00-24:00\nSaturday 12:00-24:00\nSunday 12:00-20:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until May 15, 2027.\nEach voucher is valid for one person. Purchase one or more vouchers.\nPlease reserve a table at botschaft.dk and select 'BOTSCHAFT MENU' when booking.\nThe menu can be made vegetarian. If this is your preference, please note it on your reservation."
+        },
+        {
+          "title": "WHAT IS TIPSTER INSIDER?",
+          "body": "Buy vouchers, and you’ll occasionally unlock surprise drops curated just for you—exclusive opportunities you won’t find anywhere on our website. INSIDER is time-limited and offered to only a select few, so watch your inbox for your next chance."
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41216.html",
       "lastmod": "2026-12-11",
