@@ -1,6 +1,80 @@
 {
-  "generated": "2026-12-11T13:16:25.444Z",
+  "generated": "2026-12-11T19:03:47.560Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41288.html",
+      "lastmod": "2026-12-11",
+      "id": "41288",
+      "title": "Pasta La Pasta",
+      "partner": "Pasta La Pasta",
+      "price": "100 DKK",
+      "oldPrice": "200",
+      "description": "",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "xx"
+        },
+        {
+          "title": "HOURS",
+          "body": "xx"
+        }
+      ],
+      "pending": false
+    },
+    {
+      "url": "https://www.tipster.io/team/41285.html",
+      "lastmod": "2026-12-11",
+      "id": "41285",
+      "title": "Pick whatever you like at Falk in Frederiksberg — Chef Martin Alf puts wild game köttbullar, duck confit, and French bistro flair on the table",
+      "partner": "Falk",
+      "price": "100 DKK",
+      "oldPrice": "200",
+      "description": "Chef Martin Alf grew up hunting in the Swedish woods, and the flavors of his childhood run through the menu at Falk. Inside Frederiksberg's former railway station, generations of family recipes meet French bistro classics at the neighborhood restaurant he's long wanted to call his own. Wild game k&o",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Solbjergvej 6\n2000 Frederiksberg"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday - Sunday 11:30-23:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until MONTH DATE, YEAR.\nEach voucher has a value of xxx DKK.\nYou may purchase up to x vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at madklubben.dk, but walk-ins are welcome."
+        }
+      ],
+      "pending": false
+    },
+    {
+      "url": "https://www.tipster.io/team/41271.html",
+      "lastmod": "2026-12-11",
+      "id": "41271",
+      "title": "Pick whatever you like at Pus — A new candlelit bar brings cocktails, wine, beer, and a little sweetness to Kødbyen’s historic freight hall",
+      "partner": "PUS",
+      "price": "100 DKK",
+      "oldPrice": "200",
+      "description": "Behind the industrial facade of Kødbyen's former freight hall, candles flicker on makeshift crate tables, and FRAMA furniture lends a contemporary touch to a room that wears its history well. Pus is the latest venture from the team behind ÅBEN, with a drinks menu that extends well beyond beer.",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Halmtorvet 15\n1700 Copenhagen V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Wednesday - Thursday 16:00-24:00\nFriday - Saturday 15:00-24:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until April 17, 2027.\nEach voucher has a value of 200 DKK.\nYou may purchase up to 4 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined."
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41266.html",
       "lastmod": "2026-12-11",
@@ -27,12 +101,12 @@
       "url": "https://www.tipster.io/team/41253.html",
       "lastmod": "2026-12-11",
       "id": "41253",
-      "title": "Five courses + amuse-bouche and petit fours at Botschaft",
+      "title": "Five courses + amuse-bouche and petits fours at Botschaft in Nørrebro",
       "partner": "Botschaft",
       "price": "475 DKK",
       "oldPrice": "800",
-      "description": "German and Austrian comforts with a Michelin Bib Gourmand and a rebellious streak. Botschaft has just debuted its first set menu, giving chef Lenny Hochhauser more room to take the Alpine kitchen well beyond its familiar territory. Charcoal-grilled trout in Swiss cheese beurre blanc. Fallow deer Adana kebab wit",
-      "image": "https://www.tipster.io/static/team/2026/1211/17969868284640.jpg",
+      "description": "German and Austrian comforts with a Michelin Bib Gourmand and a rebellious streak. Botschaft debuts its first set menu, giving chef Lenny Hochhauser more room to take the Alpine kitchen well beyond its familiar territory. Charcoal-grilled trout in Swiss cheese beurre blanc. Fallow deer Adana kebab with whipped",
+      "image": "https://www.tipster.io/static/team/2026/1211/17970005914789.jpg",
       "sections": [
         {
           "title": "WHERE",
@@ -44,7 +118,7 @@
         },
         {
           "title": "DETAILS",
-          "body": "The voucher can be used from today until May 15, 2027.\nEach voucher is valid for one person. Purchase one or more vouchers.\nPlease reserve a table at botschaft.dk and select 'BOTSCHAFT MENU' when booking.\nThe menu can be made vegetarian. If this is your preference, please note it on your reservation."
+          "body": "The voucher can be used from today until May 15, 2027.\nEach voucher is valid for one person.\nPurchase one or more vouchers.\nThe menu is served Wednesday - Saturday, from 17:30-24:00.\nPlease reserve a table at botschaft.dk and select 'BOTSCHAFT MENU' when booking.\nThe menu can be made vegetarian. If this is your preference, please note it on your reservation.\nThe menu is chef's choice and rotates to reflect the best produce of the season."
         },
         {
           "title": "WHAT IS TIPSTER INSIDER?",
