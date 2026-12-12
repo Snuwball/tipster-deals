@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:57:34.202Z",
+  "generated": "2026-12-12T18:55:48.406Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41288.html",
@@ -10,7 +10,7 @@
       "price": "100 DKK",
       "oldPrice": "200",
       "description": "",
-      "image": "https://www.tipster.io/static/",
+      "image": "https://www.tipster.io/static/team/2026/1212/17970883933249.jpg",
       "sections": [
         {
           "title": "WHERE",
@@ -32,7 +32,7 @@
       "price": "100 DKK",
       "oldPrice": "200",
       "description": "Chef Martin Alf grew up hunting in the Swedish woods, and the flavors of his childhood run through the menu at Falk. Inside Frederiksberg's former railway station, generations of family recipes meet French bistro classics at the neighborhood restaurant he's long wanted to call his own. Wild game k&o",
-      "image": "https://www.tipster.io/static/",
+      "image": "https://www.tipster.io/static/team/2026/1212/17970883759525.jpg",
       "sections": [
         {
           "title": "WHERE",
@@ -58,7 +58,7 @@
       "price": "100 DKK",
       "oldPrice": "200",
       "description": "Behind the industrial facade of Kødbyen's former freight hall, candles flicker on makeshift crate tables, and FRAMA furniture lends a contemporary touch to a room that wears its history well. Pus is the latest venture from the team behind ÅBEN, with a drinks menu that extends well beyond beer.",
-      "image": "https://www.tipster.io/static/",
+      "image": "https://www.tipster.io/static/team/2026/1212/17970883573106.jpg",
       "sections": [
         {
           "title": "WHERE",
@@ -123,32 +123,6 @@
         {
           "title": "WHAT IS TIPSTER INSIDER?",
           "body": "Buy vouchers, and you’ll occasionally unlock surprise drops curated just for you—exclusive opportunities you won’t find anywhere on our website. INSIDER is time-limited and offered to only a select few, so watch your inbox for your next chance."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41216.html",
-      "lastmod": "2026-12-11",
-      "id": "41216",
-      "title": "Pick whatever you like at Amator — In Østerbro, the omelet is an object of obsession",
-      "partner": "Amator",
-      "price": "125 DKK",
-      "oldPrice": "250",
-      "description": "Chef Mati Pichci chases the perfect omelet, and Copenhagen follows. At Amator, he builds a restaurant around what he can't stop thinking about: the right egg, the right record, and the best of the season's produce. The omelets arrive softly set and unfussy, folded with peppercorns and Grana Padano or la",
-      "image": "https://www.tipster.io/static/team/2026/1210/17969285682338.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Nordre Frihavnsgade 7\n2100 Copenhagen Ø"
-        },
-        {
-          "title": "HOURS",
-          "body": "Monday 9:00-15:00\nThursday - Sunday 9:00-15:00"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher can be used from today until March 22, 2027.\nAmator will be closed for winter break from December 21, 2026 - January 27, 2027.\nEach voucher has a value of 250 DKK.\nYou may purchase 1 voucher per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nIt is recommended to reserve a table in advance at shop.fresto.io/en/amator/booking."
         }
       ],
       "pending": false
