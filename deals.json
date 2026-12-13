@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12T18:55:48.406Z",
+  "generated": "2026-12-13T01:22:10.096Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41288.html",
-      "lastmod": "2026-12-12",
+      "lastmod": "2026-12-13",
       "id": "41288",
       "title": "Pasta La Pasta",
       "partner": "Pasta La Pasta",
@@ -25,7 +25,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41285.html",
-      "lastmod": "2026-12-12",
+      "lastmod": "2026-12-13",
       "id": "41285",
       "title": "Pick whatever you like at Falk in Frederiksberg — Chef Martin Alf puts wild game köttbullar, duck confit, and French bistro flair on the table",
       "partner": "Falk",
@@ -51,7 +51,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41271.html",
-      "lastmod": "2026-12-12",
+      "lastmod": "2026-12-13",
       "id": "41271",
       "title": "Pick whatever you like at Pus — A new candlelit bar brings cocktails, wine, beer, and a little sweetness to Kødbyen’s historic freight hall",
       "partner": "PUS",
@@ -76,30 +76,8 @@
       "pending": false
     },
     {
-      "url": "https://www.tipster.io/team/41266.html",
-      "lastmod": "2026-12-12",
-      "id": "41266",
-      "title": "A menu that hits every note",
-      "partner": "Tipster",
-      "price": "1 DKK",
-      "oldPrice": "1",
-      "description": "",
-      "image": "https://www.tipster.io/static/team/2026/1211/17969920316018.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Flæsketorvet 68\n1711 København V"
-        },
-        {
-          "title": "HOURS",
-          "body": "Flæsketorvet 68\n1711 København V"
-        }
-      ],
-      "pending": true
-    },
-    {
       "url": "https://www.tipster.io/team/41253.html",
-      "lastmod": "2026-12-12",
+      "lastmod": "2026-12-13",
       "id": "41253",
       "title": "Five courses + amuse-bouche and petits fours at Botschaft in Nørrebro",
       "partner": "Botschaft",
