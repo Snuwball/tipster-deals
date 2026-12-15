@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14T19:13:01.907Z",
+  "generated": "2026-12-15T01:13:56.005Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41288.html",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "id": "41288",
       "title": "Pasta La Pasta",
       "partner": "Pasta La Pasta",
@@ -25,7 +25,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41285.html",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "id": "41285",
       "title": "Pick whatever you like at Falk in Frederiksberg — Chef Martin Alf puts wild game köttbullar, duck confit, and French bistro flair on the table",
       "partner": "Falk",
@@ -51,7 +51,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41271.html",
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-15",
       "id": "41271",
       "title": "Pick whatever you like at Pus — A new candlelit bar brings cocktails, wine, beer, and a little sweetness to Kødbyen’s historic freight hall",
       "partner": "Pus",
@@ -101,32 +101,6 @@
         {
           "title": "WHAT IS TIPSTER INSIDER?",
           "body": "Buy vouchers, and you’ll occasionally unlock surprise drops curated just for you—exclusive opportunities you won’t find anywhere on our website. INSIDER is time-limited and offered to only a select few, so watch your inbox for your next chance."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41216.html",
-      "lastmod": "2026-12-11",
-      "id": "41216",
-      "title": "Pick whatever you like at Amator — In Østerbro, the omelet is an object of obsession",
-      "partner": "Amator",
-      "price": "125 DKK",
-      "oldPrice": "250",
-      "description": "Chef Mati Pichci chases the perfect omelet, and Copenhagen follows. At Amator, he builds a restaurant around what he can't stop thinking about: the right egg, the right record, and the best of the season's produce. The omelets arrive softly set and unfussy, folded with peppercorns and Grana Padano or la",
-      "image": "https://www.tipster.io/static/team/2026/1210/17969285682338.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Nordre Frihavnsgade 7\n2100 Copenhagen Ø"
-        },
-        {
-          "title": "HOURS",
-          "body": "Monday 9:00-15:00\nThursday - Sunday 9:00-15:00"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher can be used from today until March 22, 2027.\nAmator will be closed for winter break from December 21, 2026 - January 27, 2027.\nEach voucher has a value of 250 DKK.\nYou may purchase 1 voucher per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nIt is recommended to reserve a table in advance at shop.fresto.io/en/amator/booking."
         }
       ],
       "pending": false
