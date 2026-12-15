@@ -1,6 +1,32 @@
 {
-  "generated": "2026-12-15T07:36:57.331Z",
+  "generated": "2026-12-15T08:04:06.040Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41321.html",
+      "lastmod": "2026-12-15",
+      "id": "41321",
+      "title": "Killer Pre-load Team",
+      "partner": "Killer Kebab",
+      "price": "74 DKK",
+      "oldPrice": "149",
+      "description": "Killer",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "City Center\nBorgergade 18\n1300 Copenhagen K\nChristianshavn\nDronningensgade 46\n1420 Copenhagen K\nFisketorvet\nKalvebod Brygge 59\n1560 Copenhagen V"
+        },
+        {
+          "title": "HOURS",
+          "body": "City Center\nMonday - Thursday 11:30-20:30\nFriday 11:00-21:00\nSaturday 12:00-21:00\nSunday 12:00-20:30\nChristianshavn\nMonday - Friday 11:00-20:30\nSaturday - Sunday 12:00-20:30\r\nFisketorvet\nMonday - Thursday 11:00-20:30\nFriday - Saturday 11:00-21:00\nSunday 11:00-20:30"
+        },
+        {
+          "title": "DETAILS",
+          "body": "Killer"
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41288.html",
       "lastmod": "2026-12-15",
