@@ -1,6 +1,32 @@
 {
-  "generated": "2026-12-16T06:40:46.100Z",
+  "generated": "2026-12-16T12:40:17.448Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41339.html",
+      "lastmod": "2026-12-16",
+      "id": "41339",
+      "title": "Pick whatever you like at Den Vandrette — The Copenhagen wine institution pouring standout bottles alongside khachapuri and inventive small plates",
+      "partner": "Den Vandrette",
+      "price": "175 DKK",
+      "oldPrice": "300",
+      "description": "Great wine bars are rare. Great wine bars with kitchens to match are rarer still. Owned by Rosforth & Rosforth, a key supplier to Copenhagen's restaurant scene since 1995, the intimate harborside spot has long been ahead of the curve. Browse the cellar, pick your bottle, and settle in with internation",
+      "image": "https://www.tipster.io/static/team/2026/1216/17974187702780.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Havnegade 53A\n1058 Copenhagen K"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday - Thursday 17:00-22:00\nFriday - Saturday 17:00-24:00\n(Please note: The kitchen closes at 21:30 on weekdays and at 22:00 on Friday + Saturday)"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until March 20, 2027.\nThe voucher does not apply to Den Vandrette's New Year's Eve service.\nEach voucher has a value of 300 DKK.\nYou may purchase up to 2 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at denvandrette.dk, but walk-ins are welcome."
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41321.html",
       "lastmod": "2026-12-16",
@@ -66,11 +92,11 @@
         },
         {
           "title": "HOURS",
-          "body": "Monday - Sunday 11:30-23:00"
+          "body": "Monday - Friday 17:00-23:00\nSaturday - Sunday 11:30-23:00"
         },
         {
           "title": "DETAILS",
-          "body": "The voucher can be used from today until April 15, 2027.\nEach voucher has a value of 500 DKK.\nYou may purchase up to 4 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at falkbistro.dk, but walk-ins are welcome."
+          "body": "The voucher can be used from today until April 17, 2027.\nThe voucher is not valid for Falk's New Year's Eve service.\nEach voucher has a value of 500 DKK.\nYou may purchase up to 4 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at falkbistro.dk, but walk-ins are welcome."
         }
       ],
       "pending": false
