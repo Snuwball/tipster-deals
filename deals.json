@@ -1,9 +1,31 @@
 {
-  "generated": "2026-12-18T18:33:10.740Z",
+  "generated": "2026-12-19T00:36:19.465Z",
   "deals": [
     {
+      "url": "https://www.tipster.io/team/41359.html",
+      "lastmod": "2026-12-19",
+      "id": "41359",
+      "title": "On the table at Falk",
+      "partner": "Tipster",
+      "price": "1 DKK",
+      "oldPrice": "1",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1218/17976217447249.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 68\n1711 København V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Flæsketorvet 68\n1711 København V"
+        }
+      ],
+      "pending": true
+    },
+    {
       "url": "https://www.tipster.io/team/41339.html",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-19",
       "id": "41339",
       "title": "Pick whatever you like at Den Vandrette — The Copenhagen wine institution pouring standout bottles alongside khachapuri and inventive small plates",
       "partner": "Den Vandrette",
@@ -29,7 +51,7 @@
     },
     {
       "url": "https://www.tipster.io/team/41321.html",
-      "lastmod": "2026-12-18",
+      "lastmod": "2026-12-19",
       "id": "41321",
       "title": "Killer Pre-load Team",
       "partner": "Killer Kebab",
@@ -49,32 +71,6 @@
         {
           "title": "DETAILS",
           "body": "Killer"
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41288.html",
-      "lastmod": "2026-12-18",
-      "id": "41288",
-      "title": "Pick whatever you like at Pasta La Pasta in Nørrebro — Bolognese, arancini, and a century of Piedmontese craftsmanship",
-      "partner": "Pasta La Pasta",
-      "price": "100 DKK",
-      "oldPrice": "200",
-      "description": "After honing his craft in Michelin-starred kitchens, including formel B and three-starred Alinea, chef Morten Paaske found the inspiration for Pasta La Pasta on a tiny Sicilian island, where the perfect plate of pasta is a daily guarantee. His Nørrebro kitchen sources its pasta from a Piedmontese family",
-      "image": "https://www.tipster.io/static/team/2026/1217/17975230865437.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Nørrebrogade 56\n2200 Copenhagen N"
-        },
-        {
-          "title": "HOURS",
-          "body": "Monday - Thursday 11:30-20:30\nFriday - Saturday 11:30-21:00\nSunday 11:30-20:30"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher is redeemable at Pasta La Pasta in Nørrebro.\nThe voucher can be used from today until April 8, 2027.\nEach voucher has a value of 200 DKK.\nYou may purchase up to 2 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nThe voucher applies to dine-in and takeaway orders."
         }
       ],
       "pending": false
