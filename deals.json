@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:27:45.300Z",
+  "generated": "2026-12-20T06:35:49.751Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41339.html",
@@ -49,6 +49,32 @@
         {
           "title": "DETAILS",
           "body": "Killer"
+        }
+      ],
+      "pending": false
+    },
+    {
+      "url": "https://www.tipster.io/team/41285.html",
+      "lastmod": "2026-12-17",
+      "id": "41285",
+      "title": "Pick whatever you like at Falk in Frederiksberg — Chef Martin Alf puts wild game köttbullar, duck confit, and French bistro flair on the table",
+      "partner": "Falk",
+      "price": "300 DKK",
+      "oldPrice": "500",
+      "description": "Chef Martin Alf grew up hunting in the Swedish woods, and the flavors of his childhood run through the menu at Falk. Inside Frederiksberg's former railway station, generations of family recipes meet French bistro classics at the neighborhood restaurant he's long wanted to call his own. Wild game k&o",
+      "image": "https://www.tipster.io/static/team/2026/1216/17974296473422.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Solbjergvej 6\n2000 Frederiksberg"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday - Friday 17:00-23:00\nSaturday - Sunday 11:30-23:00"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until April 17, 2027.\nThe voucher is not valid for Falk's New Year's Eve service.\nEach voucher has a value of 500 DKK.\nYou may purchase up to 4 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at falkbistro.dk, but walk-ins are welcome."
         }
       ],
       "pending": false
