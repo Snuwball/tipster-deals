@@ -1,6 +1,58 @@
 {
-  "generated": "2026-12-21T18:34:08.887Z",
+  "generated": "2026-12-22T00:37:47.918Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41339.html",
+      "lastmod": "2026-12-22",
+      "id": "41339",
+      "title": "Pick whatever you like at Den Vandrette — The Copenhagen wine institution pouring standout bottles alongside khachapuri and inventive small plates",
+      "partner": "Den Vandrette",
+      "price": "175 DKK",
+      "oldPrice": "300",
+      "description": "Great wine bars are rare. Great wine bars with kitchens to match are rarer still. Owned by Rosforth & Rosforth, a key supplier to Copenhagen's restaurant scene since 1995, the intimate harborside spot has long been ahead of the curve. Browse the cellar, pick your bottle, and settle in with inspired sm",
+      "image": "https://www.tipster.io/static/team/2026/1221/17978783683985.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Havnegade 53A\n1058 Copenhagen K"
+        },
+        {
+          "title": "HOURS",
+          "body": "Monday - Thursday 17:00-22:00\nFriday - Saturday 17:00-24:00\n(Please note: The kitchen closes at 21:30 on weekdays and at 22:00 on Friday + Saturday)"
+        },
+        {
+          "title": "DETAILS",
+          "body": "The voucher can be used from today until March 20, 2027.\nThe voucher does not apply to Den Vandrette's New Year's Eve service.\nEach voucher has a value of 300 DKK.\nYou may purchase up to 2 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at denvandrette.dk, but walk-ins are welcome."
+        }
+      ],
+      "pending": false
+    },
+    {
+      "url": "https://www.tipster.io/team/41321.html",
+      "lastmod": "2026-12-22",
+      "id": "41321",
+      "title": "Killer Pre-load Team",
+      "partner": "Killer Kebab",
+      "price": "74 DKK",
+      "oldPrice": "149",
+      "description": "Killer",
+      "image": "https://www.tipster.io/static/",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "City Center\nBorgergade 18\n1300 Copenhagen K\nChristianshavn\nDronningensgade 46\n1420 Copenhagen K\nFisketorvet\nKalvebod Brygge 59\n1560 Copenhagen V"
+        },
+        {
+          "title": "HOURS",
+          "body": "City Center\nMonday - Thursday 11:30-20:30\nFriday 11:00-21:00\nSaturday 12:00-21:00\nSunday 12:00-20:30\nChristianshavn\nMonday - Friday 11:00-20:30\nSaturday - Sunday 12:00-20:30\r\nFisketorvet\nMonday - Thursday 11:00-20:30\nFriday - Saturday 11:00-21:00\nSunday 11:00-20:30"
+        },
+        {
+          "title": "DETAILS",
+          "body": "Killer"
+        }
+      ],
+      "pending": false
+    },
     {
       "url": "https://www.tipster.io/team/41362.html",
       "lastmod": "2026-12-21",
@@ -27,84 +79,6 @@
         {
           "title": "WHAT IS TIPSTER INSIDER?",
           "body": "Buy vouchers, and you’ll occasionally unlock surprise drops curated just for you—exclusive opportunities you won’t find anywhere on our website. INSIDER is time-limited and offered to only a select few, so watch your inbox for your next chance."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41339.html",
-      "lastmod": "2026-12-21",
-      "id": "41339",
-      "title": "Pick whatever you like at Den Vandrette — The Copenhagen wine institution pouring standout bottles alongside khachapuri and inventive small plates",
-      "partner": "Den Vandrette",
-      "price": "175 DKK",
-      "oldPrice": "300",
-      "description": "Great wine bars are rare. Great wine bars with kitchens to match are rarer still. Owned by Rosforth & Rosforth, a key supplier to Copenhagen's restaurant scene since 1995, the intimate harborside spot has long been ahead of the curve. Browse the cellar, pick your bottle, and settle in with inspired sm",
-      "image": "https://www.tipster.io/static/",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Havnegade 53A\n1058 Copenhagen K"
-        },
-        {
-          "title": "HOURS",
-          "body": "Monday - Thursday 17:00-22:00\nFriday - Saturday 17:00-24:00\n(Please note: The kitchen closes at 21:30 on weekdays and at 22:00 on Friday + Saturday)"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher can be used from today until March 20, 2027.\nThe voucher does not apply to Den Vandrette's New Year's Eve service.\nEach voucher has a value of 300 DKK.\nYou may purchase up to 2 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at denvandrette.dk, but walk-ins are welcome."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41321.html",
-      "lastmod": "2026-12-21",
-      "id": "41321",
-      "title": "Killer Pre-load Team",
-      "partner": "Killer Kebab",
-      "price": "74 DKK",
-      "oldPrice": "149",
-      "description": "Killer",
-      "image": "https://www.tipster.io/static/",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "City Center\nBorgergade 18\n1300 Copenhagen K\nChristianshavn\nDronningensgade 46\n1420 Copenhagen K\nFisketorvet\nKalvebod Brygge 59\n1560 Copenhagen V"
-        },
-        {
-          "title": "HOURS",
-          "body": "City Center\nMonday - Thursday 11:30-20:30\nFriday 11:00-21:00\nSaturday 12:00-21:00\nSunday 12:00-20:30\nChristianshavn\nMonday - Friday 11:00-20:30\nSaturday - Sunday 12:00-20:30\r\nFisketorvet\nMonday - Thursday 11:00-20:30\nFriday - Saturday 11:00-21:00\nSunday 11:00-20:30"
-        },
-        {
-          "title": "DETAILS",
-          "body": "Killer"
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41285.html",
-      "lastmod": "2026-12-17",
-      "id": "41285",
-      "title": "Pick whatever you like at Falk in Frederiksberg — Chef Martin Alf puts wild game köttbullar, duck confit, and French bistro flair on the table",
-      "partner": "Falk",
-      "price": "300 DKK",
-      "oldPrice": "500",
-      "description": "Chef Martin Alf grew up hunting in the Swedish woods, and the flavors of his childhood run through the menu at Falk. Inside Frederiksberg's former railway station, generations of family recipes meet French bistro classics at the neighborhood restaurant he's long wanted to call his own. Wild game k&o",
-      "image": "https://www.tipster.io/static/team/2026/1216/17974296473422.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Solbjergvej 6\n2000 Frederiksberg"
-        },
-        {
-          "title": "HOURS",
-          "body": "Monday - Friday 17:00-23:00\nSaturday - Sunday 11:30-23:00"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher can be used from today until April 17, 2027.\nThe voucher is not valid for Falk's New Year's Eve service.\nEach voucher has a value of 500 DKK.\nYou may purchase up to 4 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at falkbistro.dk, but walk-ins are welcome."
         }
       ],
       "pending": false
