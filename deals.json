@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-26T00:37:41.102Z",
+  "generated": "2026-12-26T06:36:14.747Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41378.html",
+      "lastmod": "2026-12-26",
+      "id": "41378",
+      "title": "Correction—Your Folk vouchers are valid until January 30",
+      "partner": "Tipster",
+      "price": "1 DKK",
+      "oldPrice": "1",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1226/17982615466795.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 68\n1711 København V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Flæsketorvet 68\n1711 København V"
+        }
+      ],
+      "pending": true
+    },
     {
       "url": "https://www.tipster.io/team/41321.html",
       "lastmod": "2026-12-26",
