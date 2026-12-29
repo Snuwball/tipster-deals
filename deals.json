@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-29T01:04:33.207Z",
+  "generated": "2026-12-29T07:03:28.726Z",
   "deals": [
+    {
+      "url": "https://www.tipster.io/team/41387.html",
+      "lastmod": "2026-12-29",
+      "id": "41387",
+      "title": "From Copenhagen to the world, thank you",
+      "partner": "Tipster",
+      "price": "1 DKK",
+      "oldPrice": "1",
+      "description": "",
+      "image": "https://www.tipster.io/static/team/2026/1229/17985243154112.jpg",
+      "sections": [
+        {
+          "title": "WHERE",
+          "body": "Flæsketorvet 68\n1711 København V"
+        },
+        {
+          "title": "HOURS",
+          "body": "Flæsketorvet 68\n1711 København V"
+        }
+      ],
+      "pending": true
+    },
     {
       "url": "https://www.tipster.io/team/41321.html",
       "lastmod": "2026-12-29",
@@ -49,36 +71,6 @@
         {
           "title": "DETAILS",
           "body": "The voucher can be used from today until March 20, 2027.\nThe voucher does not apply to Den Vandrette's New Year's Eve service.\nEach voucher has a value of 300 DKK.\nYou may purchase up to 2 vouchers per person.\nThe voucher must be redeemed for its full value at the time of use.\nVouchers can be used individually or combined.\nReservations can be made in advance at denvandrette.dk, but walk-ins are welcome."
-        }
-      ],
-      "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41362.html",
-      "lastmod": "2026-12-21",
-      "id": "41362",
-      "title": "Five courses + amuse-bouche and petits fours at Botschaft in Nørrebro",
-      "partner": "Botschaft",
-      "price": "475 DKK",
-      "oldPrice": "800",
-      "description": "German and Austrian comforts with a Michelin Bib Gourmand and a rebellious streak. Botschaft debuts its first set menu, giving chef Lenny Hochhauser more room to take the Alpine kitchen well beyond its familiar territory. Charcoal-grilled trout in Swiss cheese beurre blanc. Fallow deer Adana kebab with whipped",
-      "image": "https://www.tipster.io/static/team/2026/1221/17978299652338.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Ryesgade 25\n2200 Copenhagen N"
-        },
-        {
-          "title": "HOURS",
-          "body": "Wednesday - Friday 17:00-24:00\nSaturday 12:00-24:00\nSunday 12:00-20:00"
-        },
-        {
-          "title": "DETAILS",
-          "body": "The voucher can be used from today until May 15, 2027.\nBotschaft will be closed for winter break from December 21, 2026 - January 19, 2027.\nEach voucher is valid for one person.\nPurchase one or more vouchers.\nThe menu is served Wednesday - Saturday, from 17:30-24:00.\nPlease reserve a table at botschaft.dk and select 'BOTSCHAFT MENU' when booking.\nThe menu can be made vegetarian. If this is your preference, please note it on your reservation.\nThe menu is chef's choice and rotates to reflect the best produce of the season."
-        },
-        {
-          "title": "WHAT IS TIPSTER INSIDER?",
-          "body": "Buy vouchers, and you’ll occasionally unlock surprise drops curated just for you—exclusive opportunities you won’t find anywhere on our website. INSIDER is time-limited and offered to only a select few, so watch your inbox for your next chance."
         }
       ],
       "pending": false
