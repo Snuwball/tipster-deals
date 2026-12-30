@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T06:50:36.232Z",
+  "generated": "2026-12-30T12:39:50.783Z",
   "deals": [
     {
       "url": "https://www.tipster.io/team/41321.html",
@@ -26,28 +26,6 @@
         }
       ],
       "pending": false
-    },
-    {
-      "url": "https://www.tipster.io/team/41387.html",
-      "lastmod": "2026-12-29",
-      "id": "41387",
-      "title": "From Copenhagen to the world, thank you",
-      "partner": "Tipster",
-      "price": "1 DKK",
-      "oldPrice": "1",
-      "description": "",
-      "image": "https://www.tipster.io/static/team/2026/1229/17985243154112.jpg",
-      "sections": [
-        {
-          "title": "WHERE",
-          "body": "Flæsketorvet 68\n1711 København V"
-        },
-        {
-          "title": "HOURS",
-          "body": "Flæsketorvet 68\n1711 København V"
-        }
-      ],
-      "pending": true
     },
     {
       "url": "https://www.tipster.io/team/41339.html",
